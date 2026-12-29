@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jstrd.Tie - Privacy Policy</title>
+</head>
+<body>
+  <h1>Jstrd.Tie - Privacy Policy</h1>
+  <p>Effective Date: December 30, 2026</p>
+
+  <h2>1. Information We Process</h2>
+  <p>Depending on enabled features, the bot may process Discord user IDs, server IDs, channel IDs, messages, music commands, AI prompts, and configuration data.</p>
+
+  <h2>2. How We Use Information</h2>
+  <p>Information is used to provide music playback, AI responses, automated replies, and maintain bot functionality.</p>
+
+  <h2>3. AI Processing</h2>
+  <p>Jstrd.Tie uses Google Gemini API. Messages submitted to AI features may be transmitted to Google for processing.</p>
+
+  <h2>4. Data Storage</h2>
+  <p>Data storage and retention depend on the bot's technical implementation. Please contact the developer for information about specific data retention practices.</p>
+
+  <h2>5. Third-Party Services</h2>
+  <p>The bot relies on Discord and Google services. Their respective privacy policies apply.</p>
+
+  <h2>6. Data Security</h2>
+  <p>We take reasonable measures to protect information processed by the bot.</p>
+
+  <h2>7. Contact</h2>
+  <p>Tie Development: vnzero36@gmai.com</p>
+</body>
+</html>
